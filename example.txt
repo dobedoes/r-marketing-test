@@ -1,0 +1,9 @@
+# Автор: Болотін
+# Опис: рахуємо середній чек за сегментами клієнтів
+sales <- data.frame(
+segment = c("A", "B", "C"),
+revenue = c(1200, 800, 450),
+orders = c(30, 25, 15)
+)
+sales$avg_check <- sales$revenue / sales$orders
+print(sales)
